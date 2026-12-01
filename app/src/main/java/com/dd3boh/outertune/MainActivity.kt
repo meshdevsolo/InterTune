@@ -729,6 +729,7 @@ class MainActivity : ComponentActivity() {
     @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Toast.makeText(this, "MeshTuneYT • Dev: Mesh Raj", Toast.LENGTH_LONG).show()
         // Debug builds only: a file that makes this phone count as a Samsung, so Auto Blocker's
         // message and way out can be seen on an emulator. Nothing in a release.
         AutoBlocker.pretendFrom(this)
