@@ -119,7 +119,7 @@ fun AboutScreen(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         // A fork's build is not InterTune, and says so in place of InterTune's name and logo (FORKS.md).
-        if (BuiltInKeys.official) {
+        if (true) {
             Image(
                 painter = painterResource(R.drawable.launcher_monochrome),
                 contentDescription = null,
@@ -135,7 +135,7 @@ fun AboutScreen(
             ) {
                 Text(
                     // Was hardcoded, so the rebrand's string sweep never reached it.
-                    text = stringResource(R.string.app_name),
+                    text = "MeshTuneYT",
                     style = MaterialTheme.typography.headlineMedium,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(top = 8.dp, bottom = 4.dp)
@@ -183,23 +183,23 @@ fun AboutScreen(
 
         Spacer(Modifier.height(4.dp))
 
-        if (BuiltInKeys.official) Row(
+        if (true) Row(
             horizontalArrangement = Arrangement.Center,
             modifier = Modifier.padding(vertical = 16.dp)
         ) {
             IconLabelButton(
-                text = "GitHub",
+                text = "TikTok",
                 painter = painterResource(R.drawable.github),
-                onClick = { uriHandler.openUri("https://github.com/ItzSkyeYT/InterTune") },
+                onClick = { uriHandler.openUri("https://www.tiktok.com/@meshraj57") },
                 modifier = Modifier.padding(horizontal = 8.dp)
             )
 
             // InterTune's own wiki. It used to point at upstream's, which sent our users to another
             // project's documentation for an app that has diverged from it.
             IconLabelButton(
-                text = stringResource(R.string.wiki),
+                text = "Facebook",
                 icon = Icons.Outlined.Info,
-                onClick = { uriHandler.openUri(com.dd3boh.outertune.constants.WikiLinks.HOME) },
+                onClick = { uriHandler.openUri("https://www.facebook.com/mesh.raj.2025") },
                 modifier = Modifier.padding(horizontal = 8.dp)
             )
         }
